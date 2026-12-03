@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: 7fb1ea049562a904220cd73dd853b8dd
+TextureImporter:
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 1
+    sRGBTexture: 0
+    mipMapsPreserveCoverage: 1
+    alphaTestReferenceValue: 0.30
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  maxTextureSize: 512
+  textureType: 0
+  textureShape: 1
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 4
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  platformSettings: []
+  userData:
+  assetBundleName:
+  assetBundleVariant:

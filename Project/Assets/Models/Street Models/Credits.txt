@@ -1,0 +1,16 @@
+Lamborghini Gallardo 2010 — Artem P (@temp0.crazy)
+https://sketchfab.com/3d-models/lamborghini-gallardo-2010-ff0eb2242d0e42eb8b7034b4db639e56
+Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/
+Adaptations: Unity mesh and material conversion, metallic green paint, and mounting to the existing race rig.
+The model listing credits Velstyde for the brake disc and caliper (https://www.blendswap.com/blends/view/74983)
+and young-chief for the tire sidewall texture (https://www.deviantart.com/young-chief/art/bfgoodrich-bumpmap-68955392).
+
+2004 Ferrari F430 — SIU Car Garage (@Game_mode)
+https://sketchfab.com/3d-models/2004-ferrari-f430-165a7e14ef6041ba8d4e17242fe955a9
+Creative Commons Attribution-NonCommercial 4.0 International: https://creativecommons.org/licenses/by-nc/4.0/
+Adaptations: Unity mesh and material conversion, red paint adjustment, and mounting to the existing race rig.
+
+Washingtonia Robusta Palm_02 — André Murrugarra (@andre.arq.89)
+https://sketchfab.com/3d-models/washingtonia-robusta-palm-02-61df9f8be11a45c0b7048790db2569e8
+Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/
+Adaptations: Unity mesh and material conversion, foliage cutout and wind, and a reduced mesh for mid-distance views.
